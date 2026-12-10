@@ -1,0 +1,68 @@
+{
+  "start": [
+    {
+      "speaker": "Satya",
+      "text": "Akhirnya aku sampai juga. Semoga semuanya berjalan lancar.",
+      "bg": "bgschool.webp",
+      "char": "s.webp",
+      "expression": "senyum",
+      "typing_speed": 38
+    },
+    {
+      "speaker": "Satya",
+      "text": "Tunggu, kenapa tempat ini terlihat berbeda?",
+      "bg": "hutan gelap.webp",
+      "char": "s.webp",
+      "expression": "pusing",
+      "typing_speed": 32
+    },
+    {
+      "speaker": "Satya",
+      "text": "Apa itu tadi?!",
+      "bg": "hutan gelap.webp",
+      "char": "s.webp",
+      "expression": "kaget",
+      "typing_speed": 48
+    },
+    {
+      "speaker": "Satya",
+      "text": "Aku takut sesuatu yang buruk sudah terjadi.",
+      "bg": "hutan gelap.webp",
+      "char": "s.webp",
+      "expression": "takut",
+      "typing_speed": 30
+    },
+    {
+      "speaker": "Satya",
+      "text": "Siapa pun yang melakukan ini akan bertanggung jawab!",
+      "bg": "lawan.webp",
+      "char": "s.webp",
+      "expression": "marah",
+      "typing_speed": 40
+    },
+    {
+      "speaker": "Satya",
+      "text": "Aku tidak akan menyerah. Kita pasti bisa!",
+      "bg": "lawan.webp",
+      "char": "s.webp",
+      "expression": "semangat",
+      "typing_speed": 42
+    },
+    {
+      "speaker": "Satya",
+      "text": "Jangan menatapku begitu... aku jadi malu.",
+      "bg": "hutan gelap.webp",
+      "char": "s.webp",
+      "expression": "bicara",
+      "typing_speed": 28
+    },
+    {
+      "speaker": "Satya",
+      "text": "Syukurlah, akhirnya kita berhasil melewatinya bersama!",
+      "bg": "desanala.webp",
+      "char": "s.webp",
+      "expression": "bahagia",
+      "typing_speed": 38
+    }
+  ]
+}
